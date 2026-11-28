@@ -149,7 +149,7 @@ export default function BusinessCompany() {
     const message = encodeURIComponent(
       `Halo, saya tertarik untuk memesan/menggunakan layanan: ${productName}. Bisa minta informasi lebih lanjut?`,
     );
-    window.open(`https://wa.me/6285210817712?text=${message}`, "_blank");
+    window.open(`https://wa.me/6285178284915?text=${message}`, "_blank");
   };
 
   return (
