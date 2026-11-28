@@ -15,7 +15,512 @@ const wpImages = import.meta.glob(
 const img = (path) => wpImages[`../assets/images/artikel&berita/${path}`] ?? "";
 
 const artikelData = [
+    {
+    id: 37,
+    title:
+      "Ketika Imajinasi Melampaui Batas dan Semangat Bersatu Menjadi Kekuatan, Himsika Merayakan Perjalanan melalui Revoist 6.0 “Beyond the Illusion: Unite to Spark, Bloom to Lead”",
+    category: "Berita",
+    date: "28 November 2026",
+    datetime: "2026-11-28",
+    image: img("wp-22568/cover.webp"),
+    excerpt:
+      "Pada hari Minggu, 8 November 2026, Himpunan Mahasiswa Sistem Informasi Fakultas Ilmu Komputer Universitas Singaperbangsa Karawang menyelenggarakan Revoist 6.0 sebagai bentuk…",
+    content: [
+      {
+        type: "gallery",
+        images: [
+          { src: img("wp-22568/01.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/02.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/03.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/04.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/05.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/06.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/07.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/08.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/09.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/10.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/11.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/12.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/13.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/14.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/15.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/16.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/17.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22568/18.webp"), alt: "Dokumentasi" },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Pada hari Minggu, 8 November 2026, Himpunan Mahasiswa Sistem Informasi Fakultas Ilmu Komputer Universitas Singaperbangsa Karawang menyelenggarakan Revoist 6.0 sebagai bentuk perayaan Dies Natalis Himsika yang ke-6. Mengusung tema “Beyond the Illusion: Unite to Spark, Bloom to Lead”, Revoist 6.0 mengajak seluruh mahasiswa Sistem Informasi untuk melampaui batasan diri, mengubah potensi yang sebelumnya dianggap sulit dicapai menjadi sesuatu yang nyata melalui tindakan, kreativitas, dan karya.",
+      },
+      {
+        type: "paragraph",
+        text: "Tema tersebut juga merepresentasikan pentingnya kebersamaan dalam perjalanan sebuah organisasi. Semangat untuk terus berkembang tidak hanya dibangun melalui pencapaian individu, tetapi juga melalui kolaborasi dan dukungan antarsesama. Melalui Revoist 6.0, Himsika berupaya menghadirkan ruang bagi mahasiswa untuk merayakan perjalanan organisasi sekaligus mengembangkan potensi, khususnya dalam bidang nonakademik.",
+      },
+      { type: "heading", text: "Tujuan dan Bentuk Kegiatan" },
+      {
+        type: "paragraph",
+        text: "Revoist 6.0 bertujuan untuk memperingati hari jadi Himpunan Mahasiswa Sistem Informasi Universitas Singaperbangsa Karawang yang ke-6, mempererat hubungan persaudaraan antarmahasiswa Sistem Informasi, serta membangun hubungan yang harmonis di lingkungan keluarga besar Himsika.",
+      },
+      {
+        type: "paragraph",
+        text: "Dalam pelaksanaannya, Revoist 6.0 menghadirkan berbagai kegiatan yang memadukan unsur perayaan, hiburan, kreativitas, dan apresiasi. Rangkaian kegiatan tersebut meliputi pembukaan simbolis dan pemotongan tumpeng sebagai penanda bertambahnya usia Himsika, penampilan angkatan, penampilan UKF seni, konser musik, serta Revoist Awards sebagai bentuk penghargaan terhadap individu yang memberikan warna dan kontribusi dalam lingkungan Himsika.",
+      },
+      {
+        type: "paragraph",
+        text: "Tidak hanya menjadi ruang untuk menikmati hiburan, Revoist 6.0 juga memberikan kesempatan kepada mahasiswa untuk menunjukkan bakat dan kreativitas melalui berbagai kompetisi yang menjadi salah satu bagian penting dalam rangkaian perayaan tahun ini.",
+      },
+      {
+        type: "paragraph",
+        text: "Kompetisi Revoist 6.0: Merayakan Kreativitas dan Potensi Mahasiswa",
+      },
+      {
+        type: "paragraph",
+        text: "Salah satu daya tarik Revoist 6.0 adalah penyelenggaraan kompetisi yang memberikan ruang bagi mahasiswa untuk menyalurkan minat, bakat, serta kreativitasnya. Melalui kompetisi, mahasiswa tidak hanya diajak untuk berpartisipasi dalam perayaan Dies Natalis, tetapi juga didorong untuk berani menunjukkan kemampuan dan menghasilkan karya.",
+      },
+      {
+        type: "paragraph",
+        text: "Pada tahun ini, terdapat dua kompetisi yang menjadi bagian dari rangkaian Revoist 6.0, yaitu Lomba Band dan Video Singkat Promosi Revoist 6.0 bertema Magic.",
+      },
+      {
+        type: "paragraph",
+        text: "Lomba Band menjadi wadah bagi mahasiswa untuk menunjukkan kemampuan bermusik, kreativitas, serta kekompakan dalam sebuah penampilan. Melalui kompetisi ini, setiap peserta memiliki kesempatan untuk memperlihatkan karakter musikal dan kemampuan berkolaborasi dalam menghadirkan pertunjukan yang menarik.",
+      },
+      {
+        type: "paragraph",
+        text: "Sementara itu, Video Singkat Promosi Revoist 6.0 bertema Magic menjadi ruang bagi mahasiswa untuk menuangkan ide kreatif melalui media audiovisual. Dengan mengangkat konsep magic yang selaras dengan tema besar Revoist 6.0, kompetisi ini mendorong peserta untuk mengemas pesan promosi secara menarik, inovatif, dan memiliki ciri khas tersendiri.",
+      },
+      {
+        type: "paragraph",
+        text: "Kedua kompetisi tersebut menunjukkan bahwa perayaan Dies Natalis Himsika tidak hanya berfokus pada hiburan, tetapi juga menjadi kesempatan bagi mahasiswa untuk mengeksplorasi potensi di luar kegiatan akademik. Setiap karya dan penampilan yang dihadirkan menjadi bagian dari semangat untuk terus bertumbuh, berani mencoba, dan melampaui batasan diri.",
+      },
+      { type: "heading", text: "Penampilan Seni dan Konser Musik" },
+      {
+        type: "image",
+        image: img("wp-22568/16.webp"),
+        alt: "Salinan Lav00126",
+      },
+      {
+        type: "paragraph",
+        text: "Suasana Revoist 6.0 turut dimeriahkan melalui berbagai penampilan yang melibatkan mahasiswa Sistem Informasi dan unit kegiatan seni. Penampilan angkatan serta UKF seni menjadi ruang bagi mahasiswa untuk memperlihatkan kreativitas dan bakat yang dimiliki, sekaligus menghadirkan hiburan bagi seluruh pengunjung.",
+      },
+      {
+        type: "paragraph",
+        text: "Kemeriahan perayaan semakin lengkap dengan kehadiran Anesthecy & Goodbye Mars sebagai Guest Star yang turut mengisi rangkaian konser musik Revoist 6.0. Kehadiran Guest Star menjadi salah satu bagian dari upaya menghadirkan pengalaman perayaan yang lebih meriah dan memberikan hiburan bagi keluarga besar Himsika maupun pengunjung yang hadir.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui perpaduan penampilan seni, kompetisi, dan konser musik, Revoist 6.0 menjadi momentum untuk mempertemukan berbagai potensi dan kreativitas mahasiswa dalam satu ruang perayaan.",
+      },
+      { type: "heading", text: "Revoist Awards: Apresiasi untuk Keluarga Besar Himsika" },
+      {
+        type: "image",
+        image: img("wp-22568/01.webp"),
+        alt: "Salinan Dscf9406",
+      },
+      {
+        type: "paragraph",
+        text: "Selain kompetisi, Revoist 6.0 juga menghadirkan Revoist Awards sebagai bentuk apresiasi terhadap individu-individu yang memiliki karakter, kontribusi, maupun keunikan tersendiri di lingkungan Himsika.",
+      },
+      {
+        type: "paragraph",
+        text: "Penghargaan ini menjadi salah satu cara untuk memberikan pengakuan atas keberagaman karakter dan peran yang turut mewarnai perjalanan organisasi. Melalui Revoist Awards, setiap individu diharapkan dapat merasa dihargai dan semakin termotivasi untuk terus memberikan kontribusi positif bagi Himsika.",
+      },
+      { type: "heading", text: "Congratulations to the Winners of Revoist 6.0!" },
+      {
+        type: "image",
+        image: img("wp-22568/06.webp"),
+        alt: "Salinan Img 1130",
+      },
+      {
+        type: "list",
+        ordered: false,
+        items: [
+          "List pemenang Iconic Lecture Bapak Ahmad Khusaeri.",
+          "List Pemenang Top Achiever Akademik: Balqis Kusuma Putri dan Non Akademik: Zhilan",
+          "pemenang Spotlight Student akt 2026: Salma Ayu Ningtias",
+          "pemenang Spotlight Student akt 25: Imelvi Karnia Zalukhu",
+          "pemenang Spotlight Student akt 24: Ahmad Fahmi Hidayat",
+          "pemenang Spotlight Student akt 23: Mochamad Ridwan Al Anshori",
+          "Pengumuman pemenang RGT video kreatif: Tim saya, me and i.",
+          "pengumuman pemenang lomba Solo Singer 1: Salsabila",
+          "pengumuman pemenang lomba Solo Singer 2: genbi Falah",
+          "pemenang lomba band 1: Eaze Band",
+          "pemenang lomba band 2: Band Tar",
+          "Pemenang lomba band 3: The bentol",
+          "Best Performance Pensi: Akt 25",
+          "pemenang magic stamp quest: Lacinta, disha, vika",
+          "pengumuman best outfit of the night: Akbar, ratu agara",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Selamat kepada seluruh penerima penghargaan! Semoga apresiasi yang diberikan dapat menjadi motivasi untuk terus berkarya, berkembang, dan memberikan dampak positif bagi lingkungan sekitar.",
+      },
+      { type: "heading", text: "Penutup" },
+      {
+        type: "paragraph",
+        text: "Secara keseluruhan, Revoist 6.0 menjadi momentum untuk merayakan perjalanan Himsika yang telah mencapai usia keenam. Melalui berbagai rangkaian kegiatan, mulai dari pembukaan simbolis, kompetisi, penampilan seni, konser musik, hingga pemberian penghargaan, perayaan ini menghadirkan ruang bagi mahasiswa Sistem Informasi untuk saling terhubung, mengekspresikan kreativitas, dan memperkuat rasa memiliki terhadap himpunan.",
+      },
+      {
+        type: "paragraph",
+        text: "Dengan mengusung tema “Beyond the Illusion: Unite to Spark, Bloom to Lead”, Revoist 6.0 membawa pesan bahwa setiap individu memiliki potensi untuk berkembang melampaui batasan yang dimilikinya. Namun, proses tersebut akan menjadi lebih bermakna ketika dijalani bersama melalui semangat persatuan, kolaborasi, dan saling mendukung.",
+      },
+      {
+        type: "paragraph",
+        text: "Enam tahun perjalanan Himsika bukan sekadar penanda bertambahnya usia organisasi, melainkan juga pengingat akan berbagai proses, perjuangan, dan kontribusi yang telah membentuknya hingga saat ini. Semoga semangat Revoist 6.0 dapat terus menyala, mendorong seluruh keluarga besar Himsika untuk bertumbuh, bertransformasi, dan bersama-sama membawa Himsika menuju masa depan yang lebih baik.",
+      },
+    ],
+  },
   {
+    id: 38,
+    title:
+      "Ketika Langkah Kecil dalam Teknologi Menghasilkan Karya, Mahasiswa Sistem Informasi Menguji Kemampuannya melalui Study Club 2026 “Small Steps in Technology Toward Greater Impact”",
+    category: "Berita",
+    date: "27 November 2026",
+    datetime: "2026-11-27",
+    image: img("wp-22561/cover.webp"),
+    excerpt:
+      "Study Club 2026 merupakan salah satu program kerja Himpunan Mahasiswa Sistem Informasi (Himsika) yang hadir sebagai wadah bagi mahasiswa untuk memperluas wawasan, mengembangkan…",
+    content: [
+      {
+        type: "gallery",
+        images: [
+          { src: img("wp-22561/01.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/02.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/03.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/04.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/05.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/06.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/07.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/08.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/09.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/10.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/11.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/12.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/13.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/14.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/15.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/16.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/17.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/18.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22561/19.webp"), alt: "Dokumentasi" },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Study Club 2026 merupakan salah satu program kerja Himpunan Mahasiswa Sistem Informasi (Himsika) yang hadir sebagai wadah bagi mahasiswa untuk memperluas wawasan, mengembangkan minat dan bakat, serta meningkatkan keterampilan di bidang teknologi informasi. Mengusung tema “Small Steps in Technology Toward Greater Impact”, kegiatan ini membawa semangat bahwa perkembangan dan inovasi teknologi tidak selalu dimulai dari langkah besar, melainkan melalui proses belajar, latihan, dan eksplorasi yang dilakukan secara konsisten.",
+      },
+      {
+        type: "paragraph",
+        text: "Pada pelaksanaannya, Study Club 2026 berfokus pada dua bidang pembelajaran, yaitu Data Analyst dan Web Development. Kedua bidang ini dipilih sebagai ruang bagi mahasiswa Sistem Informasi untuk mengenal lebih dalam keterampilan yang relevan dengan perkembangan teknologi, sekaligus membangun kemampuan praktis melalui rangkaian pembelajaran yang terarah.",
+      },
+      { type: "heading", text: "Tujuan dan Bentuk Kegiatan" },
+      {
+        type: "paragraph",
+        text: "Study Club 2026 bertujuan untuk memberikan kesempatan kepada mahasiswa Sistem Informasi dalam mengembangkan kompetensi akademik dan keterampilan teknologi sesuai bidang yang diminati. Melalui program ini, peserta tidak hanya memperoleh pemahaman materi, tetapi juga didorong untuk menerapkan pengetahuan yang telah dipelajari ke dalam sebuah karya atau proyek.",
+      },
+      {
+        type: "paragraph",
+        text: "Kegiatan ini terbagi menjadi dua rangkaian utama, yaitu Study Club Batch dan Study Club Competition. Rangkaian Batch menjadi tahap pembelajaran dan pendampingan peserta, sedangkan Competition menjadi tahap implementasi sekaligus ajang untuk menguji hasil pembelajaran melalui proyek yang dikerjakan oleh peserta.",
+      },
+      { type: "heading", text: "Rangkaian Kegiatan" },
+      {
+        type: "paragraph",
+        text: "Study Club Batch: Membangun Kompetensi melalui Pembelajaran Intensif",
+      },
+      {
+        type: "paragraph",
+        text: "Rangkaian Study Club 2026 diawali dengan pelaksanaan Study Club Batch pada 1 September hingga 22 Oktober 2026. Dalam rangkaian ini, peserta mengikuti total 12 pertemuan yang terbagi menjadi enam pertemuan untuk bidang Data Analyst dan enam pertemuan untuk bidang Web Development.",
+      },
+      {
+        type: "image",
+        image: img("wp-22561/01.webp"),
+        alt: "Img 9719",
+      },
+      {
+        type: "paragraph",
+        text: "Pelaksanaan pembelajaran tahun ini turut menghadirkan kolaborasi bersama Haltev melalui format intensive bootcamp, dengan pemateri Kak Vannya. Melalui pendekatan pembelajaran yang terstruktur, peserta mendapatkan kesempatan untuk mempelajari materi secara bertahap sekaligus mengembangkan keterampilan praktis sesuai bidang yang dipilih.",
+      },
+      {
+        type: "image",
+        image: img("wp-22561/12.webp"),
+        alt: "Pertemuan 2",
+      },
+      {
+        type: "paragraph",
+        text: "Pada bidang Data Analyst, peserta diperkenalkan dengan alur kerja seorang analis data, mulai dari dasar pemrograman Python, pengolahan data menggunakan NumPy dan Pandas, data cleaning, Exploratory Data Analysis (EDA), visualisasi data, hingga penyusunan dashboard menggunakan Streamlit. Rangkaian pembelajaran ini diarahkan agar peserta mampu mengolah data, menemukan pola, serta menyampaikan insight melalui visualisasi dan rekomendasi berbasis data.",
+      },
+      {
+        type: "paragraph",
+        text: "Sementara itu, pada bidang Web Development, peserta mempelajari tahapan pengembangan aplikasi web dari dasar. Materi mencakup HTML, CSS, JavaScript, pengembangan interaktivitas melalui DOM, pengelolaan database menggunakan Supabase, hingga proses publikasi proyek melalui Git dan GitHub Pages. Melalui rangkaian tersebut, peserta diarahkan untuk membangun aplikasi web yang dapat berjalan secara dinamis dan dipublikasikan secara daring.",
+      },
+      {
+        type: "paragraph",
+        text: "Antusiasme mahasiswa terhadap program ini terlihat dari keterlibatan 95 peserta yang berasal dari dua angkatan, dengan rincian 65 peserta pada bidang Data Analyst dan 30 peserta pada bidang Web Development. Jumlah tersebut menjadi bagian dari semangat bersama untuk terus belajar dan mengembangkan kemampuan di bidang teknologi informasi.",
+      },
+      {
+        type: "image",
+        image: img("wp-22561/09.webp"),
+        alt: "Img 9799 1",
+      },
+      { type: "heading", text: "Study Club Competition: Menguji Kemampuan melalui Karya" },
+      {
+        type: "paragraph",
+        text: "Setelah menyelesaikan rangkaian pembelajaran, Study Club 2026 berlanjut pada tahap puncak, yaitu Study Club Competition yang dilaksanakan pada 30 Oktober 2026 bertempat di Lantai 4 Fakultas Ilmu Komputer, Universitas Singaperbangsa Karawang.",
+      },
+      {
+        type: "paragraph",
+        text: "Competition menjadi ruang bagi peserta untuk mengimplementasikan materi yang telah diperoleh selama rangkaian Batch ke dalam proyek yang dikerjakan secara berkelompok. Pada bidang Data Analyst, peserta ditantang untuk mengembangkan dashboard berbasis dataset publik dengan menyajikan visualisasi, metrik, filter, serta insight dan rekomendasi yang relevan. Sementara itu, pada bidang Web Development, peserta mengembangkan proyek aplikasi web dengan menerapkan teknologi HTML, CSS, JavaScript, Supabase, serta melakukan proses deployment melalui GitHub Pages.",
+      },
+      {
+        type: "paragraph",
+        text: "Lebih dari sekadar menghasilkan proyek, kompetisi ini menjadi kesempatan bagi peserta untuk menunjukkan kemampuan berpikir kritis, pemecahan masalah, kreativitas, dan kolaborasi. Peserta juga dituntut untuk memahami serta mampu menjelaskan proses dan hasil pekerjaan yang telah dikembangkan.",
+      },
+      {
+        type: "paragraph",
+        text: "Rangkaian kompetisi ini diikuti oleh 70 peserta, yang terdiri dari 52 peserta bidang Data Analyst dan 18 peserta bidang Web Development. Melalui kompetisi tersebut, hasil dari proses pembelajaran tidak hanya berhenti pada pemahaman materi, tetapi diwujudkan menjadi karya yang dapat ditampilkan dan diapresiasi.",
+      },
+      {
+        type: "image",
+        image: img("wp-22561/19.webp"),
+        alt: "Img 9782",
+      },
+      { type: "heading", text: "Apresiasi dan Penghargaan" },
+      {
+        type: "paragraph",
+        text: "Sebagai bentuk penghargaan atas usaha, kreativitas, dan kontribusi peserta selama rangkaian Study Club 2026, Himsika memberikan apresiasi kepada peserta yang berhasil meraih pencapaian dalam Study Club Competition maupun kategori penghargaan lainnya.",
+      },
+      {
+        type: "paragraph",
+        text: "Congratulations to the Winners of Study Club Competition and Award!",
+      },
+      { type: "heading", text: "Study Club Competition" },
+      { type: "heading", text: "Data analyst" },
+      {
+        type: "list",
+        ordered: false,
+        items: [
+          "Juara 1 Pattern",
+          "Juara 2 Machine Learning",
+        ],
+      },
+      { type: "heading", text: "Web Development" },
+      {
+        type: "list",
+        ordered: false,
+        items: [
+          "Juara 1 Flask",
+          "Juara 2 React",
+        ],
+      },
+      { type: "heading", text: "Data analyst" },
+      {
+        type: "list",
+        ordered: false,
+        items: [
+          "The Active Spirit ( Bilqis luthfiazra danies)",
+          "The Curious Learner ( Fitria Septi Ramadhani)",
+        ],
+      },
+      { type: "heading", text: "Web Development" },
+      {
+        type: "list",
+        ordered: false,
+        items: [
+          "The Active Spirit (Ramzi Aprilla Ruslan)",
+          "The Curious Learner (Muhammad Aji Nur Majid)",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Selamat kepada seluruh pemenang atas pencapaian yang telah diraih! Semoga penghargaan ini menjadi motivasi untuk terus mengembangkan kemampuan, menghasilkan karya yang lebih baik, dan berani mengambil kesempatan baru di bidang teknologi informasi.",
+      },
+      { type: "heading", text: "Penutup" },
+      {
+        type: "paragraph",
+        text: "Melalui Study Club 2026, Himsika berharap kegiatan ini dapat menjadi salah satu langkah awal bagi mahasiswa Sistem Informasi untuk terus mengeksplorasi potensi dan mengembangkan kompetensi di bidang teknologi. Perjalanan yang dimulai dari pembelajaran dasar, dilanjutkan dengan praktik, hingga diwujudkan melalui kompetisi menjadi pengingat bahwa setiap kemampuan besar tumbuh dari proses yang konsisten.",
+      },
+      {
+        type: "paragraph",
+        text: "Sebab, setiap langkah kecil dalam belajar dan berkarya memiliki peluang untuk menghadirkan dampak yang lebih besar. Teruslah belajar, berkolaborasi, dan berkembang bersama Study Club!",
+      },
+    ],
+  },
+  {
+    id: 39,
+    title:
+      "Ketika Perjalanan sebagai Mahasiswa Sistem Informasi Dimulai, Kebersamaan dan Kolaborasi Tumbuh melalui Information System Gathering 2026  “Bersatu dalam Kebersamaan, Membangun Karakter Kuat dengan Menumbuhkan Semangat Kolaborasi.”",
+    category: "Berita",
+    date: "27 November 2026",
+    datetime: "2026-11-27",
+    image: img("wp-22522/cover.webp"),
+    excerpt:
+      "Karawang — Pada Sabtu dan Minggu, 10–11 Oktober 2026, Himpunan Mahasiswa Sistem Informasi Fakultas Ilmu Komputer Universitas Singaperbangsa Karawang (UNSIKA) menyelenggarakan…",
+    content: [
+      {
+        type: "gallery",
+        images: [
+          { src: img("wp-22522/01.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/02.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/03.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/04.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/05.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/06.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/07.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/08.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/09.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/10.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/11.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/12.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/13.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/14.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22522/15.webp"), alt: "Dokumentasi" },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "<b>Karawang</b> — Pada Sabtu dan Minggu, 10–11 Oktober 2026, Himpunan Mahasiswa Sistem Informasi Fakultas Ilmu Komputer Universitas Singaperbangsa Karawang (UNSIKA) menyelenggarakan kegiatan <i>Information System Gathering</i> (ISGATH) 2026 di Agro Kartika Karawang. Mengusung tema <i>“Bersatu dalam Kebersamaan, Membangun Karakter Kuat dengan Menumbuhkan Semangat Kolaborasi”</i>, acara ini menjadi tahap kaderisasi terakhir bagi mahasiswa baru Sistem Informasi angkatan 2026. Kegiatan ini menggabungkan pengakraban, pembentukan karakter, dan pembekalan awal mengenai dunia keilmuan Sistem Informasi serta lingkungan organisasi kemahasiswaan.",
+      },
+      {
+        type: "image",
+        image: img("wp-22522/cover.webp"),
+        alt: "Lav08694",
+      },
+      { type: "heading", text: "Tujuan Kegiatan" },
+      {
+        type: "paragraph",
+        text: "ISGATH 2026 dirancang sebagai wadah untuk mempererat hubungan antarmahasiswa sekaligus mempersiapkan mereka menghadapi perkuliahan. Secara rinci, kegiatan ini bertujuan untuk:",
+      },
+      {
+        type: "list",
+        ordered: false,
+        items: [
+          "Mempererat tali persaudaraan, rasa kekeluargaan, solidaritas, serta kemampuan kerja sama dan adaptasi mahasiswa baru.",
+          "Memberikan pembekalan keilmuan mengenai pola pikir mahasiswa Sistem Informasi, ruang lingkup dunia industri, peluang karier, hingga logika berpikir sistematis.",
+          "Memperkenalkan struktur dan peran organisasi kemahasiswaan (Himsika) serta membentuk identitas angkatan secara demokratis.",
+        ],
+      },
+      {
+        type: "image",
+        image: img("wp-22522/x01.webp"),
+        alt: "Lav07417 1",
+      },
+      { type: "heading", text: "Acara dan Bentuk Kegiatan" },
+      {
+        type: "paragraph",
+        text: "Acara ini memadukan sesi akademis, diskusi, praktik langsung, hingga aktivitas kebersamaan di alam terbuka dengan alur sebagai berikut:",
+      },
+      {
+        type: "list",
+        ordered: false,
+        items: [
+          "<b>Opening Ceremony:</b> Pembukaan acara yang diwarnai prosesi simbolis bunga matahari sebagai lambang harapan, kebebasan, dan diterimanya mahasiswa baru ke dalam keluarga besar Sistem Informasi.",
+          "<b>Pembekalan Keilmuan & Praktik Proyek:</b> Terdiri dari Pemaparan Materi 1 (<i>Pembentukan Mindset Mahasiswa Sistem Informasi</i>), <i>Talkshow</i> (<i>Dunia Sistem Informasi dan Peluang Kariernya</i>), serta Materi 2 (<i>Think in Systems: Membangun Logika dengan Flowchart</i>). Pemahaman tersebut langsung diterapkan melalui praktikum berkelompok <b>Flow Puzzle Challenge</b> menggunakan Figma (termasuk logika keputusan dan <i>error handling</i>), yang hasilnya kemudian dipresentasikan dalam sesi <b>Mini Pameran</b>.",
+          "<b>Pengenalan Organisasi & Demokrasi Angkatan:</b> Diisi dengan <i>Sharing Session</i> dan FGD singkat bersama pengurus Himsika mengenai divisi dan program kerja, serta <b>Pemilihan Ketua Angkatan Sistem Informasi 2026</b> melalui pemaparan visi-misi dan pemungutan suara.",
+          "<b>Aktivitas Pengakraban:</b> Meliputi <i>outbound</i> untuk membangun strategi dan kekompakan, pentas seni dan bakat untuk menyalurkan kreativitas, serta jelajah malam untuk melatih keberanian dan saling dukung antarpeserta.",
+          "<b>Prosesi Pengukuhan:</b> Momen puncak kaderisasi yang ditandai dengan penyalaan api unggun, pembacaan sumpah oleh Ketua Himpunan, dan pengibaran bendera Panji Himsika sebagai simbol resminya angkatan 2026 menjadi bagian dari keluarga besar Himsika.",
+          "<b>Hiburan & Penutupan:</b> Rangkaian acara diakhiri dengan senam pagi, <i>Colour Party</i>, <i>games</i>, putar hadiah, penyampaian kesan-pesan, serta <i>Closing Ceremony</i> sebagai refleksi akhir kegiatan.",
+        ],
+      },
+      {
+        type: "image",
+        image: img("wp-22522/x02.webp"),
+        alt: "Lav07800",
+      },
+      { type: "heading", text: "Penutupan" },
+      {
+        type: "image",
+        image: img("wp-22522/x03.webp"),
+        alt: "Lav07872",
+      },
+    ],
+  },
+  {
+    id: 40,
+    title:
+      "Ketika Gerbang Masuk menuju Prodi mulai terbuka, Mahasiswa belajar Keterampilan Manajemen melalui Latihan Keterampilan Manajemen Mahasiswa Pra-Dasar 2026 “Ignite Within: Bentuk Dirimu, Pimpin Jalanmu”",
+    category: "Berita",
+    date: "27 November 2026",
+    datetime: "2026-11-27",
+    image: img("wp-22493/cover.webp"),
+    excerpt:
+      "JAKARTA — Pada Kamis, 27 Agustus 2026, Himpunan Mahasiswa Sistem Informasi Fakultas Ilmu Komputer UNSIKA menyelenggarakan LKMM Pra-Dasar 2026 di Aula Syekh Quro UNSIKA.…",
+    content: [
+      {
+        type: "gallery",
+        images: [
+          { src: img("wp-22493/01.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/02.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/03.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/04.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/05.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/06.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/07.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/08.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/09.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/10.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/11.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/12.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/13.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/14.webp"), alt: "Dokumentasi" },
+          { src: img("wp-22493/15.webp"), alt: "Dokumentasi" },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "<b>JAKARTA</b> — Pada Kamis, 27 Agustus 2026, Himpunan Mahasiswa Sistem Informasi Fakultas Ilmu Komputer UNSIKA menyelenggarakan <b>LKMM Pra-Dasar 2026</b> di Aula Syekh Quro UNSIKA. Kegiatan kaderisasi tingkat program studi ini ditujukan bagi mahasiswa baru Sistem Informasi angkatan 2026 dengan mengusung tema <i>“Ignite Within: Bentuk Dirimu, Pimpin Jalanmu”</i>.",
+      },
+      {
+        type: "image",
+        image: img("wp-22493/x01.webp"),
+        alt: "Img 8784 1",
+      },
+      { type: "heading", text: "Tujuan Kegiatan" },
+      {
+        type: "paragraph",
+        text: "Sebagai program kerja Himpunan Mahasiswa Sistem Informasi, LKMM Pra-Dasar 2026 berfungsi sebagai bekal awal bagi mahasiswa baru selama menempuh pendidikan di perguruan tinggi. Secara spesifik, kegiatan ini bertujuan untuk:",
+      },
+      {
+        type: "list",
+        ordered: false,
+        items: [
+          "Membantu mahasiswa baru mengenali potensi serta karakteristik dirinya.",
+          "Mengembangkan keterampilan dasar manajemen diri dan pemahaman mengenai pentingnya komunikasi, kerja sama, serta tanggung jawab.",
+          "Memperkenalkan lingkungan organisasi kemahasiswaan sebagai wadah untuk berkembang dan berkontribusi.",
+          "Menanamkan nilai bahwa kepemimpinan berawal dari kemampuan mengenali, membentuk, dan mengarahkan diri sendiri sebelum memimpin orang lain.",
+        ],
+      },
+      { type: "heading", text: "Acara dan Bentuk Kegiatan" },
+      {
+        type: "paragraph",
+        text: "Acara ini tidak sekadar menyajikan materi satu arah, melainkan menggabungkan pembelajaran interaktif dan praktik langsung melalui susunan kegiatan berikut:",
+      },
+      {
+        type: "list",
+        ordered: false,
+        items: [
+          "<b>Opening Ceremony:</b> Pembukaan acara yang diisi dengan laporan ketua pelaksana dan sambutan sebagai penanda dimulainya proses pengenalan lingkungan prodi dan kaderisasi awal.",
+          "<b>Pemaparan Materi:</b> Sesi pembekalan wawasan dasar seputar pengembangan potensi diri, pengelolaan tanggung jawab, keterampilan manajemen mahasiswa, serta pembentukan karakter untuk menghadapi tantangan perkuliahan.",
+          "<b>Critical Student Discussion (CSD):</b> Forum diskusi kelompok terarah yang melatih mahasiswa mengidentifikasi masalah, berpikir kritis, bertukar pikiran, serta membangun keberanian dalam menyampaikan gagasan.",
+          "<b>Debat:</b> Sesi untuk melatih kemampuan berbicara di depan umum, menyusun argumen berbasis alasan logis, serta menumbuhkan sikap terbuka dan objektif dalam menghargai perbedaan pandangan.",
+          "<b>Kegiatan Interaktif dan Istirahat:</b> Sesi selingan untuk menjaga antusiasme, meningkatkan keterlibatan peserta, serta mempererat komunikasi dan kerja sama antarmahasiswa.",
+          "<b>Closing Ceremony:</b> Sesi penutup yang menandai berakhirnya seluruh rangkaian pelaksanaan LKMM Pra-Dasar 2026.",
+        ],
+      },
+      { type: "heading", text: "Penutupan" },
+      {
+        type: "paragraph",
+        text: "Mahasiswa baru diharapkan mampu beradaptasi dengan dinamika kampus, terus mengembangkan potensi, serta bertanggung jawab atas langkah yang diambil selama masa studi.",
+      },
+      {
+        type: "image",
+        image: img("wp-22493/x04.webp"),
+        alt: "Salinan Lav06450",
+      },
+    ],
+  },
+{
     id: 5,
     is_hot: true,
     title:
