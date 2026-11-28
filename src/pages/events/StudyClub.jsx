@@ -80,13 +80,13 @@ const timelineData = [
     date: "31 Agustus - 24 Oktober 2026",
     title: "Pelaksanaan Batch Pertemuan",
     desc: "Rangkaian 6 sesi pertemuan intensif daring dan luring mencakup teori, studi kasus, serta hands-on coding.",
-    status: "Active",
+    status: "Done",
   },
   {
     date: "31 Oktober 2026",
     title: "Workshop & Perlombaan Akhir",
     desc: "Puncak penutupan Study Club dengan seminar workshop ahli dan kompetisi showcase karya antar peserta.",
-    status: "Upcoming",
+    status: "Done",
   },
 ];
 

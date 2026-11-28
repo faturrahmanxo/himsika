@@ -790,7 +790,7 @@ const artikelData = [
   {
     id: 7,
     title:
-      "Revoist 5.0  “Symphony in Celebration of Light, Laughs, and Legacy”",
+      "Revoist 5.0 “Symphony in Celebration of Light, Laughs, and Legacy”",
     category: "Berita",
     date: "18 November 2025",
     datetime: "2025-11-18",
@@ -923,7 +923,7 @@ const artikelData = [
   {
     id: 9,
     title:
-      "Information System Gathering  “Building Sense of Solidarity and Warmth While Embracing Responsibility”",
+      "Information System Gathering “Building Sense of Solidarity and Warmth While Embracing Responsibility”",
     category: "Berita",
     date: "28 Oktober 2025",
     datetime: "2025-10-28",
@@ -1008,7 +1008,7 @@ const artikelData = [
     datetime: "2025-09-25",
     image: img("wp-19766/cover.webp"),
     excerpt:
-      "Latihan Keterampilan Manajemen Mahasiswa Pra-Dasar 2025“Membangun Pemimpin Berkarakter: Cerdas, Tanggap, Bertanggung Jawab”",
+      "Latihan Keterampilan Manajemen Mahasiswa Pra-Dasar 2025 “Membangun Pemimpin Berkarakter: Cerdas, Tanggap, Bertanggung Jawab”",
     content: [
       {
         type: "gallery",
@@ -1134,7 +1134,7 @@ const artikelData = [
         ordered: true,
         items: [
           "Perlombaan Tingkat Nasional<br />Perlombaan ini menjadi ajang kompetisi kreatif yang melibatkan siswa SMA/SMK, dan mahasiswa dari berbagai Universitas di Indonesia. Tujuannya untuk mengasah keterampilan, memperkuat semangat kompetitif, serta membuka ruang kolaborasi antar siswa SMA/SMK dan mahasiswa di tingkat nasional.<br /><br />",
-          "Talkshow <br />Talkshow Silogy Expo 2025 mengangkat tema “Menabung vs Investasi Crypto: Strategi Cerdas di Era Keuangan Digital”. Acara ini menghadirkan dua narasumber dosen Fakultas Ilmu Komputer Unsika, yaitu Apriade Voutama, M.Kom. dan Ade Andri Hendriadi, S.Si., M.Kom.. Melalui sesi ini, peserta mendapatkan pemahaman mendalam mengenai strategi finansial modern, perbandingan antara menabung dan investasi, serta peluang dan risiko yang ada di era keuangan digital. Talkshow dipandu oleh Nabila Latifa Tullaili dan Muhammad Luthfi Ramadhan sebagai Master of Ceremony.<br /><br />",
+          "Talkshow <br />Talkshow Silogy Expo 2025 mengangkat tema “Menabung vs Investasi Crypto: Strategi Cerdas di Era Keuangan Digital”. Acara ini menghadirkan dua narasumber dosen Fakultas Ilmu Komputer Unsika, yaitu Apriade Voutama, M.Kom. dan Ade Andri Hendriadi, S.Si., M.Kom. Melalui sesi ini, peserta mendapatkan pemahaman mendalam mengenai strategi finansial modern, perbandingan antara menabung dan investasi, serta peluang dan risiko yang ada di era keuangan digital. Talkshow dipandu oleh Nabila Latifa Tullaili dan Muhammad Luthfi Ramadhan sebagai Master of Ceremony.<br /><br />",
           "Pameran Mahasiswa Sistem Informasi <br />Pameran menjadi ruang apresiasi karya-karya inovatif mahasiswa. Berbagai produk seperti ide, dan karya kreatif ditampilkan untuk menunjukkan potensi generasi muda dalam menjawab tantangan teknologi, bisnis digital, dan seni.",
         ],
       },
@@ -1246,7 +1246,7 @@ const artikelData = [
     datetime: "2025-07-29",
     image: img("wp-19664/cover.webp"),
     excerpt:
-      "Make Connection 2025“Kolaborasi Antar Himpunan Mahasiswa untuk Meningkatkan Value Organisasi dan Mempererat Kekeluargaan dengan Cara Membangun Koneksi”",
+      "Make Connection 2025 “Kolaborasi Antar Himpunan Mahasiswa untuk Meningkatkan Value Organisasi dan Mempererat Kekeluargaan dengan Cara Membangun Koneksi”",
     content: [
       {
         type: "gallery",
@@ -1384,7 +1384,7 @@ const artikelData = [
     datetime: "2024-12-31",
     image: img("wp-18090/cover.webp"),
     excerpt:
-      "REVOIST 4.0“Spirit Of Fire, Relighting Dreams and Changing the Future”",
+      "REVOIST 4.0 “Spirit Of Fire, Relighting Dreams and Changing the Future”",
     content: [
       {
         type: "gallery",
@@ -1684,7 +1684,7 @@ const artikelData = [
   {
     id: 20,
     title:
-      "Education Fair : Silogy Expo 2024 – AI  Everywhere: How Artificial Intelligence Changing Our World",
+      "Education Fair : Silogy Expo 2024 – AI Everywhere: How Artificial Intelligence Changing Our World",
     category: "Berita",
     date: "24 Oktober 2024",
     datetime: "2024-10-24",
@@ -2006,7 +2006,7 @@ const artikelData = [
       },
       {
         type: "paragraph",
-        text: "Pada IS Gath 2023 ini terdapat dapat menjadi sarana atau forum Silaturahmi dan ikatan persaudaraan Mahasiswa Sistem Informasi. Membangun kader kader Sistem Informasi yang berintlektual. Juga berguna sebagai bahan pembelajaran atau pembekalan untuk mahasiswa sistem Informasi khususnya mahasiswa baru untuk memahami jurusannya.",
+        text: "Pada IS Gath 2023 ini dapat menjadi sarana atau forum Silaturahmi dan ikatan persaudaraan Mahasiswa Sistem Informasi. Membangun kader kader Sistem Informasi yang berintlektual. Juga berguna sebagai bahan pembelajaran atau pembekalan untuk mahasiswa sistem Informasi khususnya mahasiswa baru untuk memahami jurusannya.",
       },
     ],
   },
@@ -2050,7 +2050,7 @@ const artikelData = [
   {
     id: 25,
     title:
-      "Education Fair : Worrkshop PBB 2023 – React Integration with External API’S",
+      "Education Fair : Workshop PBB 2023 – React Integration with External API's",
     category: "Berita",
     date: "7 November 2023",
     datetime: "2023-11-07",
@@ -2074,11 +2074,11 @@ const artikelData = [
       },
       {
         type: "paragraph",
-        text: "Workshop PBB atau Program Belajar Bareng adalah sebuah workshop yang dilakukan dalam sehari untuk melakukan pelatihan singkat dibidang pemrograman. Pada tahun 2023 ini, Workshop PBB mengangkat Tema “React Integration with External API’S”.",
+        text: "Workshop PBB atau Program Belajar Bareng adalah sebuah workshop yang dilakukan dalam sehari untuk melakukan pelatihan singkat dibidang pemrograman. Pada tahun 2023 ini, Workshop PBB mengangkat Tema “React Integration with External API's”.",
       },
       {
         type: "paragraph",
-        text: "Pada tanggal 24 Juni 2023, kita melaksanakan rangkaian pertam dari Workshop PBB 2023 ini yaitu dengan materi “Infinite Learning”, setelah rangkaian pertama selesai kita masuk ke rangkaian kedua acara yaitu seminar dengan judul “Karir sebagai ReactJS Developer” yang dibawakan langsung oleh Kang Naufal Ahmad Fadilah. Setelah rangkaian pertama dan kedua selesai dilanjutkan dengan rangkaian inti dari Workshop PBB yaitu Workshop dengan tema “React integration with External API’S” yang dibawakan oleh Kang Irfan Maulana. Pada rangkaian workshop peserta melaksanakan coding bareng membuat sebuah website lyrics finder dengan ReactJS. Para peserta melakukan praktek coding selama kurang lebih 2 jam",
+        text: "Pada tanggal 24 Juni 2023, kita melaksanakan rangkaian pertama dari Workshop PBB 2023 ini yaitu dengan materi “Infinite Learning”, setelah rangkaian pertama selesai kita masuk ke rangkaian kedua acara yaitu seminar dengan judul “Karir sebagai ReactJS Developer” yang dibawakan langsung oleh Kang Naufal Ahmad Fadilah. Setelah rangkaian pertama dan kedua selesai dilanjutkan dengan rangkaian inti dari Workshop PBB yaitu Workshop dengan tema “React integration with External API's” yang dibawakan oleh Kang Irfan Maulana. Pada rangkaian workshop peserta melaksanakan coding bareng membuat sebuah website lyrics finder dengan ReactJS. Para peserta melakukan praktek coding selama kurang lebih 2 jam",
       },
     ],
   },
@@ -2091,7 +2091,7 @@ const artikelData = [
     datetime: "2023-10-27",
     image: img("wp-16997/cover.webp"),
     excerpt:
-      "Silogy Expo merupakan kepanjangan dari Silogy Fest dan Expo , Acara ini merupakan rangkaian terakhir dan puncak dari Event Edufair 2023, pada Silogy Expo ini terdapat 3 rangkaian, yaitu Perlombaan setelah itu ada…",
+      "Silogy Expo merupakan kepanjangan dari Silogy Fest dan Expo, Acara ini merupakan rangkaian terakhir dan puncak dari Event Edufair 2023, pada Silogy Expo ini terdapat 3 rangkaian, yaitu Perlombaan setelah itu ada…",
     content: [
       {
         type: "gallery",
@@ -2113,7 +2113,7 @@ const artikelData = [
       },
       {
         type: "paragraph",
-        text: "Silogy Expo merupakan kepanjangan dari Silogy Fest dan Expo , Acara ini merupakan rangkaian terakhir dan puncak dari Event Edufair 2023, pada Silogy Expo ini terdapat 3 rangkaian, yaitu Perlombaan setelah itu ada talkshow dan juga Pameran Karya Anak Sistem Informasi Unsika, Tahun ini silogy Expo mengusung tema “Become a creative people in the era of digital technology”",
+        text: "Silogy Expo merupakan kepanjangan dari Silogy Fest dan Expo, Acara ini merupakan rangkaian terakhir dan puncak dari Event Edufair 2023, pada Silogy Expo ini terdapat 3 rangkaian, yaitu Perlombaan setelah itu ada talkshow dan juga Pameran Karya Anak Sistem Informasi Unsika, Tahun ini silogy Expo mengusung tema “Become a creative people in the era of digital technology”",
       },
       {
         type: "paragraph",
@@ -2341,7 +2341,7 @@ const artikelData = [
       },
       {
         type: "paragraph",
-        text: "Information System EXPO 2022 yang membawa tema “Gali Kreasi dalam Menciptakan Inovasi dibidang Teknologi dan Informasi” ditutup dengan pengumuman 3 karya terbaik yaitu Karya Terbaik 1 yang diraih oleh Ular Ningrat dengan memamerkan Data Visualization, Karya Terbaik 2 yang diraih oleh team Pluto Project dengan UI/UX Research and Dseign yaitu Car To Go “Easiest way to rent car “, dan teakhir ada Karya Terbaik 3 yang diraih oleh team Log Minerva dengan memamerkan perencanaan aplikasi Atma Pharma milik mereka.<br /> Selesainya acara Indormation System EXPO 2022 dengan sukses ini juga menjadi akhir dari rangkaian acara Education Fair 2022. Harapan para juri bahwa acara yang berlangsung seperti IS EXPO 2022 atau pun rangkaian acara Education Fair 2022 ini bisa jadi batu loncatan para mahasiswa Program Studi Sistem Informasi UNSIKA kedepannya dalam mengembangkan softskill maupunn hardskill mahasiswa, besar juga harapan Himsika selaku penyelenggara bahwa di tahun yang akan datang rangkaian acara Education Fair dapat diikuti dan dihadiri oleh banyak partisipan.<br />",
+        text: "Information System EXPO 2022 yang membawa tema “Gali Kreasi dalam Menciptakan Inovasi dibidang Teknologi dan Informasi” ditutup dengan pengumuman 3 karya terbaik yaitu Karya Terbaik 1 yang diraih oleh Ular Ningrat dengan memamerkan Data Visualization, Karya Terbaik 2 yang diraih oleh team Pluto Project dengan UI/UX Research and Design yaitu Car To Go “Easiest way to rent car”, dan terakhir ada Karya Terbaik 3 yang diraih oleh team Log Minerva dengan memamerkan perencanaan aplikasi Atma Pharma milik mereka.<br /> Selesainya acara Indormation System EXPO 2022 dengan sukses ini juga menjadi akhir dari rangkaian acara Education Fair 2022. Harapan para juri bahwa acara yang berlangsung seperti IS EXPO 2022 atau pun rangkaian acara Education Fair 2022 ini bisa jadi batu loncatan para mahasiswa Program Studi Sistem Informasi UNSIKA kedepannya dalam mengembangkan softskill maupunn hardskill mahasiswa, besar juga harapan Himsika selaku penyelenggara bahwa di tahun yang akan datang rangkaian acara Education Fair dapat diikuti dan dihadiri oleh banyak partisipan.<br />",
       },
     ],
   },
@@ -2382,7 +2382,7 @@ const artikelData = [
       },
       {
         type: "paragraph",
-        text: '“Kami menegaskan bahwa <a href="https://www.tribunnews.com/tag/keamanan-siber" >keamanan siber</a> merupakan tanggung jawab bersama, untuk itu, BSSN memberikan dukungan teknis dan meminta seluruh PSE untuk memastikan keamanan Sistem Elektronik di lingkungan masing-masing sesuai dengan amanat Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik yang menyatakan bahwa “Setiap Penyelenggara Sistem Elektronik harus menyelenggarakan Sistem Elektronik secara andal dan aman serta bertanggung jawab terhadap beroperasinya Sistem Elektronik sebagaimana mestinya,” kata Ariandi Putra , Sabtu (10/9/2022) dikutip dari <a href="https://www.tribunnews.com/nasional/2022/09/10/bssn-koordinasi-dengan-siber-polri-dan-sekretariat-negara-soal-dugaan-kebocoran-data" ><i>Tribunnews.com</i></a><i >.</i>',
+        text: '“Kami menegaskan bahwa <a href="https://www.tribunnews.com/tag/keamanan-siber" >keamanan siber</a> merupakan tanggung jawab bersama, untuk itu, BSSN memberikan dukungan teknis dan meminta seluruh PSE untuk memastikan keamanan Sistem Elektronik di lingkungan masing-masing sesuai dengan amanat Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik yang menyatakan bahwa “Setiap Penyelenggara Sistem Elektronik harus menyelenggarakan Sistem Elektronik secara andal dan aman serta bertanggung jawab terhadap beroperasinya Sistem Elektronik sebagaimana mestinya,” kata Ariandi Putra, Sabtu (10/9/2022) dikutip dari <a href="https://www.tribunnews.com/nasional/2022/09/10/bssn-koordinasi-dengan-siber-polri-dan-sekretariat-negara-soal-dugaan-kebocoran-data" ><i>Tribunnews.com</i></a><i >.</i>',
       },
       {
         type: "paragraph",
@@ -2553,7 +2553,7 @@ const artikelData = [
     datetime: "2022-07-27",
     image: img("wp-1789/cover.webp"),
     excerpt:
-      "Workshop PBB  atau Program Belajar Bareng adalah sebuah workshop yang dilakukan dua hari berturut-turut untuk melakukan pelatihan singkat dibidang pemrograman Python dan UI/UX.",
+      "Workshop PBB atau Program Belajar Bareng adalah sebuah workshop yang dilakukan dua hari berturut-turut untuk melakukan pelatihan singkat dibidang pemrograman Python dan UI/UX.",
     content: [
       {
         type: "gallery",
@@ -2583,7 +2583,7 @@ const artikelData = [
       },
       {
         type: "paragraph",
-        text: "Event ini diadakan pada tanggal 13 & 14 Juli 2022 dengan tema “Go Beyond Your Digital Skill” di isi 2 pemateri yang berpengalaman yaitu Vembry Fiska yang memberikan materi pemrograman <strong>Python</strong> dengan materi <strong>Identify Python With OOP </strong>pada tanggal 13 Juli yang dilanjutkan dengan M. Rizal Vahlevi yang memberikan materi <strong>UI/UX</strong> dengan materi <strong>Start UI/UX Prototyping With Figma For Beginner </strong>pada tanggal 14 Juli yang dilaksanakan dari aplikasi Zoom Meeting.",
+        text: "Event ini diadakan pada tanggal 13 & 14 Juli 2022 dengan tema “Go Beyond Your Digital Skill” diisi 2 pemateri yang berpengalaman yaitu Vembry Fiska yang memberikan materi pemrograman <strong>Python</strong> dengan materi <strong>Identify Python With OOP </strong>pada tanggal 13 Juli yang dilanjutkan dengan M. Rizal Vahlevi yang memberikan materi <strong>UI/UX</strong> dengan materi <strong>Start UI/UX Prototyping With Figma For Beginner </strong>pada tanggal 14 Juli yang dilaksanakan dari aplikasi Zoom Meeting.",
       },
     ],
   },
@@ -2624,7 +2624,7 @@ const artikelData = [
       },
       {
         type: "paragraph",
-        text: "Event ini diadakan pada tanggal 18 & 25 Juni 2022 dengan tema “Pelajari hari ini sampaikan untuk masa depan” di isi 4 pemateri yang berpengalaman yaitu Rizqi M. dan Citra Ayu W. yang masing-masing memberikan materi <b>Building Start Up</b> dan <b>Cara Menjual Website Pertamamu</b> pada tanggal 18 Juni yang dilanjutkan dengan Doddy P. dan Raharja P. Yang masing-masing mengisi materi <b>Cara Anak Muda Berinvestasi</b> dan <b>Tips and Trick Copywriting</b> pada tanggal 25 Juni yang dilaksanakan dari aplikasi Zoom Meeting.",
+        text: "Event ini diadakan pada tanggal 18 & 25 Juni 2022 dengan tema “Pelajari hari ini sampaikan untuk masa depan” diisi 4 pemateri yang berpengalaman yaitu Rizqi M. dan Citra Ayu W. yang masing-masing memberikan materi <b>Building Start Up</b> dan <b>Cara Menjual Website Pertamamu</b> pada tanggal 18 Juni yang dilanjutkan dengan Doddy P. dan Raharja P. Yang masing-masing mengisi materi <b>Cara Anak Muda Berinvestasi</b> dan <b>Tips and Trick Copywriting</b> pada tanggal 25 Juni yang dilaksanakan dari aplikasi Zoom Meeting.",
       },
     ],
   },

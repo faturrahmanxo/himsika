@@ -77,16 +77,16 @@ const timelineData = [
     status: "Done",
   },
   {
-    date: "10 - 12 Oktober 2026",
+    date: "10 - 11 Oktober 2026",
     title: "Pelaksanaan ISGATH 2026",
     desc: "Rangkaian kegiatan keakraban, sharing session kakak tingkat, team building, dan malam puncak kebersamaan.",
-    status: "Active",
+    status: "Done",
   },
   {
     date: "16 Oktober 2026",
     title: "Evaluasi & Malam Apresiasi",
     desc: "Rapat evaluasi panitia serta penutupan resmi tahapan kaderisasi angkatan 2026.",
-    status: "Upcoming",
+    status: "Done",
   },
 ];
 

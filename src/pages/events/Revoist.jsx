@@ -86,7 +86,7 @@ const timelineData = [
     date: "07 - 09 November 2026",
     title: "Malam Puncak Dies Natalis Revoist 6.0",
     desc: "Puncak perayaan akbar diisi tumpengan simbolis, penampilan seni tari & musik, Revoist Awards, photobooth, dan konser guest star.",
-    status: "Active",
+    status: "Done",
   },
 ];
 

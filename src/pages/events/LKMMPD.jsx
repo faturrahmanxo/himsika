@@ -80,13 +80,13 @@ const timelineData = [
     date: "24 - 29 Agustus 2026",
     title: "Pelaksanaan LKMMPD 2026",
     desc: "Pelatihan manajemen diri, kepemimpinan organisasi, critical thinking, dan penyelesaian studi kasus kemahasiswaan.",
-    status: "Active",
+    status: "Done",
   },
   {
     date: "02 September 2026",
     title: "Evaluasi & Pengukuhan Kelulusan",
     desc: "Rapat evaluasi kelulusan peserta serta persiapan menuju tahapan kaderisasi LKMM selanjutnya.",
-    status: "Upcoming",
+    status: "Done",
   },
 ];
 

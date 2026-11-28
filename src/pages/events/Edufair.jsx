@@ -83,13 +83,13 @@ const timelineData = [
     date: "15 Oktober 2026",
     title: "Pelaksanaan Edufair (Day 1)",
     desc: "Pembukaan acara, pelaksanaan Seminar Nasional teknologi, dan hari pertama Pameran Karya Mahasiswa.",
-    status: "Active",
+    status: "Done",
   },
   {
     date: "16 Oktober 2026",
     title: "Puncak Acara & Awarding (Day 2)",
     desc: "Pelaksanaan Workshop intensif, Final Kompetisi, serta malam puncak pengumuman pemenang dan penutupan.",
-    status: "Upcoming",
+    status: "Done",
   },
 ];
 

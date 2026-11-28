@@ -33,7 +33,7 @@ export const upcomingEvents = [
   {
     id: 3,
     image: Isgath,
-    date: "10 - 12 Oktober 2026",
+    date: "10 - 11 Oktober 2026",
     title: "ISGATH 2026",
     desc: "Information System Gathering merupakan kegiatan kaderisasi pengenalan Program Studi Sistem Informasi Universitas Singaperbangsa Karawang kepada mahasiswa baru guna mempererat rasa kekeluargaan dan solidaritas bersama.",
     link: "/isgath",
@@ -66,7 +66,7 @@ export const upcomingEvents = [
     id: 7,
     image: logoHimsika,
     date: "25 Mei 2026",
-    title: "Make Connection",
+    title: "Make Connection 2026",
     desc: "Program kerja Divisi Relasi berupa studi banding kolaboratif ke Himpunan Mahasiswa Komputer di luar UNSIKA untuk saling bertukar wawasan keorganisasian, tata kelola kepengurusan, dan membangun relasi jangka panjang.",
     link: "/make-connection",
   },

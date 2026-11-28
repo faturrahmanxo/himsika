@@ -83,13 +83,13 @@ const timelineData = [
     date: "24 Juni 2026",
     title: "Pelaksanaan Company Tour (PT INTI)",
     desc: "Kunjungan langsung ke fasilitas, showroom teknologi, dan sesi interaktif dengan praktisi PT Industri Telekomunikasi Indonesia.",
-    status: "Active",
+    status: "Done",
   },
   {
     date: "30 Juni 2026",
     title: "Evaluasi & Pembuatan Laporan",
     desc: "Penyusunan laporan hasil kunjungan industri serta evaluasi pelaksanaan kegiatan.",
-    status: "Upcoming",
+    status: "Done",
   },
 ];
 

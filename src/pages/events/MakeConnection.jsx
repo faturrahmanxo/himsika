@@ -80,13 +80,13 @@ const timelineData = [
     date: "09 Mei 2026",
     title: "Pelaksanaan Kunjungan (Match Day)",
     desc: "Pemberangkatan dan pelaksanaan studi banding ke Himpunan Mahasiswa tujuan.",
-    status: "Active",
+    status: "Done",
   },
   {
     date: "12 Mei 2026",
     title: "Evaluasi & Follow Up",
     desc: "Rapat evaluasi kegiatan dan perumusan rencana kolaborasi lanjutan.",
-    status: "Upcoming",
+    status: "Done",
   },
 ];
 
